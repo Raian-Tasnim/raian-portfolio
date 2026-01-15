@@ -31,11 +31,10 @@ export default function Hero() {
               View Work
             </a>
 
-            {/* BUTTON: Download Resume */}
+            {/* CV DOWNLOAD LINK */}
+            
             <a
-              href="https://drive.google.com/file/d/1XSaeUwoKeH-eK6kZn4RWWWqi1aoSKpKA/view?usp=sharing"
-              target="_blank" 
-              rel="noopener noreferrer"
+              href="https://drive.google.com/uc?export=download&id=1XSaeUwoKeH-eK6kZn4RWWWqi1aoSKpKA"
               className="px-8 py-3 border border-white/20 rounded-full hover:border-primary hover:text-primary transition-all font-semibold text-text"
             >
               Download Resume
@@ -45,10 +44,8 @@ export default function Hero() {
 
         {/* RIGHT SIDE - IMAGE */}
         <div className="relative order-1 md:order-2 flex justify-center">
-          
           <div className="absolute w-80 h-80 bg-primary/20 rounded-full blur-3xl -z-10 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
           
-          {/* The Image */}
           <img 
             src={profileImg} 
             alt="Raian Tasnim Saoda" 
