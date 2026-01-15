@@ -15,7 +15,7 @@ export default function Hero() {
 
           <h1 className="text-5xl md:text-7xl font-extrabold leading-tight text-text mb-6">
             Raian Tasnim <br />
-            Saoda
+            <span className="text-primary">Saoda</span>
           </h1>
 
           <p className="max-w-xl text-muted text-lg leading-relaxed mb-8">
@@ -31,21 +31,24 @@ export default function Hero() {
               View Work
             </a>
 
+            {/* BUTTON: Download Resume */}
             <a
-              href="#contact"
+              href="https://drive.google.com/file/d/1XSaeUwoKeH-eK6kZn4RWWWqi1aoSKpKA/view?usp=sharing"
+              target="_blank" 
+              rel="noopener noreferrer"
               className="px-8 py-3 border border-white/20 rounded-full hover:border-primary hover:text-primary transition-all font-semibold text-text"
             >
-              Contact Me
+              Download Resume
             </a>
           </div>
         </div>
 
         {/* RIGHT SIDE - IMAGE */}
         <div className="relative order-1 md:order-2 flex justify-center">
-          {/* Decorative Circle Behind Image */}
+          
           <div className="absolute w-80 h-80 bg-primary/20 rounded-full blur-3xl -z-10 top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"></div>
           
-          {/* The Image Itself */}
+          {/* The Image */}
           <img 
             src={profileImg} 
             alt="Raian Tasnim Saoda" 
