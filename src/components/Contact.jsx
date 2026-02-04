@@ -10,9 +10,9 @@ export default function Contact() {
         <SectionHeading title="Contact" subtitle="Get In Touch" />
 
         <p className="text-gray-400 leading-relaxed mb-6">
-          📍 Dhaka, Bangladesh <br />
-          📧 raiantasnim2411@gmail.com <br />
-          📞 01709624076
+           Dhaka, Bangladesh <br />
+           raiantasnim2411@gmail.com <br />
+           01709624076
         </p>
 
         <div className="flex gap-6">

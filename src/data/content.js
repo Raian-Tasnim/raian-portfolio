@@ -36,6 +36,15 @@ export const projects = [{
         color: "from-emerald-500 to-teal-400"
     },
     {
+        title: "Pet Shop",
+        category: "Adoption & E-Commerce",
+        desc: "A comprehensive platform allowing users to adopt pets, buy new essentials, and sell used pet items.",
+        tech: ["React.js", "Tailwind CSS"],
+        live: "https://pet-shop-two-delta.vercel.app/",
+        github: "https://github.com/Raian-Tasnim",
+        color: "from-rose-500 to-red-400"
+    },
+    {
         title: "Nex-Mail AI",
         category: "Email Marketing Tool",
         desc: "AI-powered email generator offering casual, formal, and friendly tone options with custom and built-in templates.",
